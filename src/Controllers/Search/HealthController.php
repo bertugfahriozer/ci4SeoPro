@@ -1,6 +1,6 @@
 <?php
 
-namespace ci4seopro\Controllers\Seo;
+namespace ci4seopro\Controllers\Search;
 
 use ci4seopro\Config\Seo;
 use CodeIgniter\Controller;
